@@ -862,7 +862,7 @@ taotao:
           - /file/**
           - /job/**
           - /sys/**
-          - /api/v2026.12/sys/**
+          - /api/v2027.01/sys/**
     core:
       async:
         enabled: false
