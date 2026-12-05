@@ -8,7 +8,7 @@ dependencies {
     //作为 包验证，防止修改
     api 'commons-codec:commons-codec:1.23.0'
     // redis 分布式锁
-    api 'redis.clients:jedis:8.0.2'
+    api 'redis.clients:jedis:8.1.0'
     //Lettuce Redis客户端
     api('io.lettuce:lettuce-core:7.8.0.RELEASE') {
         exclude group: 'io.netty', module: 'netty-handler'

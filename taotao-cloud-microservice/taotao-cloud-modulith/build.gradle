@@ -42,23 +42,23 @@ dependencies {
 
     //https://github.com/xmolecules/jmolecules
     //https://central.sonatype.com/artifact/org.jmolecules/jmolecules-ddd
-    implementation 'org.jmolecules:jmolecules-layered-architecture:2.0.1'
-    implementation 'org.jmolecules:jmolecules-hexagonal-architecture:2.0.1'
-    implementation 'org.jmolecules:jmolecules-onion-architecture:2.0.1'
-    implementation 'org.jmolecules:jmolecules-ddd:2.0.1'
-    implementation 'org.jmolecules:jmolecules-events:2.0.1'
+    implementation 'org.jmolecules:jmolecules-layered-architecture:2.1.0'
+    implementation 'org.jmolecules:jmolecules-hexagonal-architecture:2.1.0'
+    implementation 'org.jmolecules:jmolecules-onion-architecture:2.1.0'
+    implementation 'org.jmolecules:jmolecules-ddd:2.1.0'
+    implementation 'org.jmolecules:jmolecules-events:2.1.0'
 
     //https://github.com/xmolecules/jmolecules-integrations
     //https://central.sonatype.com/artifact/org.jmolecules.integrations/jmolecules-spring
-    implementation("org.jmolecules.integrations:jmolecules-bytebuddy:0.33.0") {
+    implementation("org.jmolecules.integrations:jmolecules-bytebuddy:0.34.0") {
         exclude group: "org.hibernate", module: "hibernate-core"
     }
-    implementation 'org.jmolecules.integrations:jmolecules-jackson:0.33.0'
-    implementation 'org.jmolecules.integrations:jmolecules-jpa:0.33.0'
-    implementation 'org.jmolecules.integrations:jmolecules-spring:0.33.0'
-    implementation 'org.jmolecules.integrations:jmolecules-starter-ddd:0.33.0'
-    testImplementation 'org.jmolecules.integrations:jmolecules-archunit:0.33.0'
-    testImplementation 'org.jmolecules.integrations:jmolecules-starter-test:0.33.0'
+    implementation 'org.jmolecules.integrations:jmolecules-jackson:0.34.0'
+    implementation 'org.jmolecules.integrations:jmolecules-jpa:0.34.0'
+    implementation 'org.jmolecules.integrations:jmolecules-spring:0.34.0'
+    implementation 'org.jmolecules.integrations:jmolecules-starter-ddd:0.34.0'
+    testImplementation 'org.jmolecules.integrations:jmolecules-archunit:0.34.0'
+    testImplementation 'org.jmolecules.integrations:jmolecules-starter-test:0.34.0'
 
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
 }
