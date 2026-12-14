@@ -23,7 +23,7 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.context.annotation.Description;
 
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @ConditionalOnClass({GetCurrentTimeByTimeZoneIdService.class})
 @ConditionalOnProperty(
         prefix = "spring.ai.toolcalling.time",

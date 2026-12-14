@@ -40,7 +40,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
  * 实际上 nameserver 的 UPDATE_AND_CREATE_TOPIC 是 idempotent + 总是把 topic 绑到所有已注册 broker.
  * 所以简单地一直重试就能解决问题.
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @ConditionalOnProperty(prefix = "ttc.mq", name = "enabled", havingValue = "true")
 public class TtcMqTopicBootstrap {
 

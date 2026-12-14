@@ -35,7 +35,7 @@ import java.util.Map;
  *
  * @author Mark sunlightcs@gmail.com
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class ShiroConfig {
 
     @Bean("securityManager")

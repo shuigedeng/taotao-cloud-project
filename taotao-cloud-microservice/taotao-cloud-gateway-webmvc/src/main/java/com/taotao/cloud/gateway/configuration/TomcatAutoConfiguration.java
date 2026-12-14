@@ -42,7 +42,7 @@ import java.util.concurrent.ThreadFactory;
  * @version 2021.9
  * @since 2021-09-02 21:29:52
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class TomcatAutoConfiguration {
 
 	/**

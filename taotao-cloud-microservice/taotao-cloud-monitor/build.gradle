@@ -47,7 +47,7 @@ configurations {
         exclude group: "org.springframework.boot", module: "spring-boot-starter-data-jpa"
         exclude group: "org.springframework.boot", module: "spring-boot-starter-undertow"
         exclude group: "com.querydsl", module: "querydsl-apt"
-        //exclude group: "commons-logging", module: "commons-logging"
+
 
         resolutionStrategy {
             force "com.google.protobuf:protobuf-java:4.36.2"

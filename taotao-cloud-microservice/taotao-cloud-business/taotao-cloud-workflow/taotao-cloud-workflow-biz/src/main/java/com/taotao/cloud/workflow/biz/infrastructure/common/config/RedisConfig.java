@@ -24,7 +24,7 @@ import org.springframework.data.redis.serializer.Jackson2JsonRedisSerializer;
 import org.springframework.data.redis.serializer.StringRedisSerializer;
 
 /** */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class RedisConfig {
 
     @Bean

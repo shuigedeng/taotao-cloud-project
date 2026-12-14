@@ -30,7 +30,7 @@ package com.taotao.cloud.media.biz.infrastructure.media.config; // package com.z
 // *
 // *
 // */
-// @Configuration
+// @Configuration(proxyBeanMethods = false)
 // public class FileStaticConfig implements WebMvcConfigurer {
 //
 //	@Value("${mediaserver.path}")

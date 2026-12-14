@@ -12,7 +12,7 @@ import org.springframework.context.annotation.Configuration;
  * <p>跟随 ttc.mq.host.enabled 开关 (默认关): 寄生 all-in-one 模式由宿主打开,
  * standalone 分布式模式 (ttc-mq 独立容器) 不开. TtcMqAutoConfiguration (client) 不受影响.
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @ConditionalOnProperty(prefix = "ttc.mq.host", name = "enabled", havingValue = "true", matchIfMissing = false)
 @ComponentScan(basePackages = "com.taotao.cloud.mq.spring.host")
 public class MqHostAutoConfiguration {

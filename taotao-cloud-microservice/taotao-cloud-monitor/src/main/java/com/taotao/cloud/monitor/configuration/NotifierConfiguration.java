@@ -48,7 +48,7 @@ import reactor.core.publisher.Mono;
  * @version 2022.03
  * @since 2021/12/01 10:01
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @AutoConfigureAfter(AdminServerAutoConfiguration.class)
 public class NotifierConfiguration {
 

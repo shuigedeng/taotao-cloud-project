@@ -39,7 +39,7 @@ import org.springframework.context.annotation.Configuration;
  * @author yingzi
  * @since 2025/6/13
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @EnableConfigurationProperties({McpNodeProperties.class})
 public class McpGaphConfiguration {
 

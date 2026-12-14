@@ -15,7 +15,7 @@ package com.taotao.cloud.xxljob.util.old;//package com.xxl.job.admin.web.interce
 // *
 // * @author xuxueli 2015-12-12 18:09:04
 // */
-//@Configuration
+//@Configuration(proxyBeanMethods = false)
 //public class CommonDataInterceptor implements WebMvcConfigurer {
 //
 //	@Override

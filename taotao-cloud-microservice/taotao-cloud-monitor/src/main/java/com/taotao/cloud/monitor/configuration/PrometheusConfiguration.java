@@ -74,12 +74,12 @@ import org.springframework.scheduling.annotation.Async;
  * @version 2021.9
  * @since 2021-09-02 20:01:42
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @EnableConfigurationProperties({PrometheusProperties.class})
 @ConditionalOnProperty(prefix = PrometheusProperties.PREFIX, name = "enabled", havingValue = "true")
 public class PrometheusConfiguration {
 
-    @Configuration
+    @Configuration(proxyBeanMethods = false)
     @ConditionalOnBean(DiscoveryClient.class)
     @ConditionalOnDiscoveryEnabled
     // @ConditionalOnBlockingDiscoveryEnabled
@@ -100,7 +100,7 @@ public class PrometheusConfiguration {
         }
     }
 
-    @Configuration
+    @Configuration(proxyBeanMethods = false)
     @ConditionalOnBean(ReactiveDiscoveryClient.class)
     @ConditionalOnDiscoveryEnabled
     @ConditionalOnReactiveDiscoveryEnabled

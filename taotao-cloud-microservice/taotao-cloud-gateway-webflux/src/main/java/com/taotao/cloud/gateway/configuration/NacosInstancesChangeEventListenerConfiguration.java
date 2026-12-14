@@ -45,7 +45,7 @@ import org.springframework.stereotype.Component;
  * @version 2022.03
  * @since 2020/4/29 22:13
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class NacosInstancesChangeEventListenerConfiguration {
 
     /**

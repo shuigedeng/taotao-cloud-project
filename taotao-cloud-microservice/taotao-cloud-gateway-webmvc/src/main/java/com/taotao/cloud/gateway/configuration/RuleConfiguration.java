@@ -29,7 +29,7 @@ import org.springframework.context.annotation.Configuration;
  * @version 2023.04
  * @since 2023-05-06 17:39:13
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class RuleConfiguration {
 
     @Bean

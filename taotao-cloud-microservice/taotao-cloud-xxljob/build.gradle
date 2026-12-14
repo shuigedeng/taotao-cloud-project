@@ -47,7 +47,6 @@ configurations {
 
         resolutionStrategy {
             //force "org.codehaus.groovy:groovy:3.0.25"
-            //force "com.alibaba.nacos:nacos-client:3.3.0"
             force "com.google.protobuf:protobuf-java:4.36.2"
             force "com.google.protobuf:protobuf-java-util:4.36.2"
         }

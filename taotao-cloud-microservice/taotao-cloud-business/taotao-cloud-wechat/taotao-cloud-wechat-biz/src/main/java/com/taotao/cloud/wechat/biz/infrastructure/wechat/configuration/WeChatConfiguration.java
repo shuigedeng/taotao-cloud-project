@@ -31,7 +31,7 @@ import org.springframework.context.annotation.Configuration;
  * @author xxm
  * @since 2022/7/15
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @RequiredArgsConstructor
 public class WeChatConfiguration {
 

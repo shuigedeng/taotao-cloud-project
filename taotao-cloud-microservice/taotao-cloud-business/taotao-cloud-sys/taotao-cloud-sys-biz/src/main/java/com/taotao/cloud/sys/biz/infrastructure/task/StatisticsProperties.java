@@ -28,7 +28,7 @@ import org.springframework.context.annotation.Configuration;
  * @since 2021/2/21 10:19
  */
 @Data
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @ConfigurationProperties(prefix = "taotao.statistics")
 public class StatisticsProperties {
 

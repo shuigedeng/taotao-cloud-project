@@ -28,7 +28,7 @@ import org.springframework.context.annotation.Configuration;
  * @version 2022.04 1.0.0
  * @since 2021/09/03 17:58
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 // @EnableScheduling
 public class DisruptorJob {
 

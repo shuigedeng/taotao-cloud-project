@@ -38,7 +38,7 @@ import java.util.concurrent.ConcurrentHashMap;
  *   <li>管理所有 Producer / Consumer 的生命周期</li>
  * </ul>
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @ConditionalOnClass(DefaultMQProducer.class)
 @ConditionalOnProperty(prefix = "ttc.mq", name = "enabled", havingValue = "true", matchIfMissing = true)
 @EnableConfigurationProperties(TtcMqProperties.class)

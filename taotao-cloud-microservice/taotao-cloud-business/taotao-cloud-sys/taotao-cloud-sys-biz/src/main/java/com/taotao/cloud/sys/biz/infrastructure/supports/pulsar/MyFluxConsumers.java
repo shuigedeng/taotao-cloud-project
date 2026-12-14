@@ -28,7 +28,7 @@ package com.taotao.cloud.sys.biz.infrastructure.supports.pulsar;
 // import org.springframework.context.event.EventListener;
 // import org.springframework.stereotype.Service;
 //
-// @Configuration
+// @Configuration(proxyBeanMethods = false)
 // public class MyFluxConsumers {
 //
 //	@Autowired

@@ -52,7 +52,7 @@
 // *
 // * @author shuigedeng
 // */
-//@Configuration
+//@Configuration(proxyBeanMethods = false)
 //public class SentinelConfiguration {
 //
 //    // @Bean

@@ -27,7 +27,7 @@ import org.springframework.context.annotation.Configuration;
  * @author Tony
  * @since 2022-12-26 10:24
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class FlowableConfig implements EngineConfigurationConfigurer<SpringProcessEngineConfiguration> {
     @Override
     public void configure(SpringProcessEngineConfiguration engineConfiguration) {

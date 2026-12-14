@@ -30,7 +30,7 @@ import javax.annotation.PostConstruct;
  *
  * @since 2022/05/03
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class SpringShutdownHook {
 
     private static final Logger logger = LoggerFactory.getLogger(SpringShutdownHook.class);

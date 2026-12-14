@@ -31,7 +31,7 @@ import redis.clients.jedis.JedisPooled;
  * @author yingzi
  * @date 2025/5/29 11:32
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class RedisConfig {
 
     private static final Logger logger = LoggerFactory.getLogger(RedisConfig.class);

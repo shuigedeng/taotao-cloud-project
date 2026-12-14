@@ -38,7 +38,7 @@ import org.springframework.context.annotation.Configuration;
  * @author yingzi
  * @date 2025/4/14:22:48
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class ElasticsearchConfig {
 
     private static final Logger logger = LoggerFactory.getLogger(ElasticsearchConfig.class);

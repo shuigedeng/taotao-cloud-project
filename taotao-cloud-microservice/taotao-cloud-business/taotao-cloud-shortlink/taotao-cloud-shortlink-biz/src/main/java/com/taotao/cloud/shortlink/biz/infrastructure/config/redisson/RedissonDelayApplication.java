@@ -37,7 +37,7 @@ import java.util.Map;
  * @version 2022.04
  * @since 2022-04-28 11:53:44
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class RedissonDelayApplication {
 
     @Bean

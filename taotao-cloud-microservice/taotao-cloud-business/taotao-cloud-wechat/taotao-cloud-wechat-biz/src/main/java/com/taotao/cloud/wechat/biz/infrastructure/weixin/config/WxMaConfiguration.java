@@ -42,7 +42,7 @@ import org.springframework.context.annotation.Configuration;
  * @author <a href="https://github.com/binarywang">Binary Wang</a>
  */
 @Slf4j
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @EnableConfigurationProperties(com.taotao.cloud.wechat.biz.weixin.config.WxMaProperties.class)
 public class WxMaConfiguration {
 

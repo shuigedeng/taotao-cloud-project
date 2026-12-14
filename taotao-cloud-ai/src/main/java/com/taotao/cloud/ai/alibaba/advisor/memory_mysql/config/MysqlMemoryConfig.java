@@ -27,7 +27,7 @@ import org.springframework.jdbc.datasource.DriverManagerDataSource;
  * @author yingzi
  * @date 2025/5/28 08:12
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class MysqlMemoryConfig {
 
     @Value("${spring.ai.chat.memory.repository.jdbc.mysql.jdbc-url}")

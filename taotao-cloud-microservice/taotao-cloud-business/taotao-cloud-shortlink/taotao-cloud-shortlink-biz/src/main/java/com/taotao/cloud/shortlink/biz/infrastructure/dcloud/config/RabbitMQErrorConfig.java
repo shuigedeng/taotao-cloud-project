@@ -17,7 +17,7 @@ import org.springframework.context.annotation.Configuration;
  * @Author 刘森飚
  **/
 
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @Slf4j
 public class RabbitMQErrorConfig {
 

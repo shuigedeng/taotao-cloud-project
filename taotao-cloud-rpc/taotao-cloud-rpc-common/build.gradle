@@ -1,7 +1,7 @@
 dependencies {
     api "io.github.shuigedeng:taotao-boot-starter-common"
 
-    api('com.alibaba.nacos:nacos-client:3.3.0') {
+    api('com.alibaba.nacos:nacos-client:3.3.1') {
         exclude group: 'org.slf4j', module: 'slf4j-api'
     }
 

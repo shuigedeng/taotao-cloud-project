@@ -12,7 +12,7 @@ import org.springframework.context.event.ContextRefreshedEvent;
  *
  * @author 
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @Slf4j
 public class DeviceClientStartupConfig implements ApplicationListener<ContextRefreshedEvent> {
 

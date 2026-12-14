@@ -47,7 +47,7 @@ import org.springframework.scheduling.concurrent.ThreadPoolTaskExecutor;
  * @version 2026.04
  * @since 2025-12-19 09:30:45
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @Order(2)
 public class UserLogCommandRunner implements CommandLineRunner {
 

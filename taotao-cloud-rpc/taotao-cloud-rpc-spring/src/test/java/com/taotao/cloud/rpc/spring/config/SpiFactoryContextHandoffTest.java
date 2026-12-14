@@ -34,7 +34,7 @@ class SpiFactoryContextHandoffTest {
         }
     }
 
-    @Configuration
+    @Configuration(proxyBeanMethods = false)
     static class HandoffConfig {
         @Bean
         HandoffSPI handoff() {

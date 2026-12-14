@@ -33,7 +33,7 @@ import org.springframework.http.server.reactive.HttpHandler;
  * @version 2022.03
  * @since 2020/4/29 22:11
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @AllArgsConstructor
 @ConditionalOnProperty(
         prefix = HttpsProperties.PREFIX,

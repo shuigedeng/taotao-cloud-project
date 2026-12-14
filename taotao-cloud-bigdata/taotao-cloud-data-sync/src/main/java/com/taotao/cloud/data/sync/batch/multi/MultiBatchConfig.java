@@ -32,7 +32,7 @@ import org.springframework.transaction.PlatformTransactionManager;
  * @author : dylanz
  * @since : 08/25/2020
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @EnableBatchProcessing
 public class MultiBatchConfig {
 

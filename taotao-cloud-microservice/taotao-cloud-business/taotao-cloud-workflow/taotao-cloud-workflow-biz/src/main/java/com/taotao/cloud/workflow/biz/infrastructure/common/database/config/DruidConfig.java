@@ -31,7 +31,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /** 数据源配置 */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class DruidConfig {
 
     @Autowired

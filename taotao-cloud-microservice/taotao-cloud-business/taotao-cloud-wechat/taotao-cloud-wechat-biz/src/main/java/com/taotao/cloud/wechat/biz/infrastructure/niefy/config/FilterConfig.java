@@ -28,7 +28,7 @@ import org.springframework.web.filter.DelegatingFilterProxy;
  *
  * @author Mark sunlightcs@gmail.com
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class FilterConfig {
 
     @Bean

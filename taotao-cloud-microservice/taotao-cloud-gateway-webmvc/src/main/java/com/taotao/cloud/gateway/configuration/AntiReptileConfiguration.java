@@ -42,7 +42,7 @@
 // * @version 2023.04
 // * @since 2023-05-06 17:01:21
 // */
-//@Configuration
+//@Configuration(proxyBeanMethods = false)
 //@ConditionalOnBean(RedissonClient.class)
 //@EnableConfigurationProperties(AntiReptileProperties.class)
 //@ConditionalOnProperty(

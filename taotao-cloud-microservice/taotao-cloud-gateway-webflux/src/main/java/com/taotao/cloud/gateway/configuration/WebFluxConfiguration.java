@@ -42,7 +42,7 @@ import reactor.core.publisher.Mono;
  * @version 2022.03
  * @since 2020/4/29 22:13
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @EnableConfigurationProperties({
     DynamicRouteProperties.class,
     ApiProperties.class,

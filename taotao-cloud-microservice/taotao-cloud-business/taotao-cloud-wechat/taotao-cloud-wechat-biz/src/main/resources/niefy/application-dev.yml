@@ -4,8 +4,3 @@ spring:
         url: jdbc:mysql://${MYSQL_IP:localhost}:${MYSQL_PORT:3306}/wx?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai
         username: ${MYSQL_USERNAME:root}
         password: ${MYSQL_PASSWORD:123456}
-
-springfox:
-    documentation:
-        swagger-ui:
-            enabled: true

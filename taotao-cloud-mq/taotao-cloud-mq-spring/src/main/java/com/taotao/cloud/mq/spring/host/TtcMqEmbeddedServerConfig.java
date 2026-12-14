@@ -33,7 +33,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
  * 子进程 stdout/stderr 重定向到 {@code ${java.io.tmpdir}/ttc-mq-nameserver.log} 等,
  * shutdown hook 在 ttc-opc 关停时一并 destroy 子进程.
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @ConditionalOnProperty(prefix = "ttc.mq", name = "enabled", havingValue = "true")
 public class TtcMqEmbeddedServerConfig {
 

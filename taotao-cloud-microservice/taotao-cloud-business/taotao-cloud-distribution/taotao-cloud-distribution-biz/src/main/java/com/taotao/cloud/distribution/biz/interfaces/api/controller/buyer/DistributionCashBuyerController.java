@@ -35,7 +35,6 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
-import springfox.documentation.annotations.ApiIgnore;
 
 import java.math.BigDecimal;
 
@@ -63,7 +62,6 @@ public class DistributionCashBuyerController {
                     @Max(value = 9999, message = "提现金额单次最多允许提现9999元")
                     @Min(value = 1, message = "提现金额单次最少提现金额为1元")
                     @NotNull
-                    @ApiIgnore
                     BigDecimal price) {
         if (Boolean.TRUE.equals(distributionCashService.cash(price))) {
             return Result.success();

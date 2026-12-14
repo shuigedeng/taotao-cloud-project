@@ -31,7 +31,7 @@ import java.util.Map;
  * @author 
  */
 @Slf4j
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class DeviceEmulatorConfig {
 
     @Autowired

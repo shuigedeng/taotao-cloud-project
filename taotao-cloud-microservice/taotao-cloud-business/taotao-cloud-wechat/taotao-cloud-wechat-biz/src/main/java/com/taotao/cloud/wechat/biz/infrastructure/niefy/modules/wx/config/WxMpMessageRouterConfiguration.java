@@ -29,7 +29,7 @@ import static me.chanjar.weixin.common.api.WxConsts.XmlMsgType.EVENT;
 import static me.chanjar.weixin.mp.constant.WxMpEventConstants.CustomerService.KF_CREATE_SESSION;
 
 @RequiredArgsConstructor
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class WxMpMessageRouterConfiguration {
     private final LogHandler logHandler;
     private final NullHandler nullHandler;

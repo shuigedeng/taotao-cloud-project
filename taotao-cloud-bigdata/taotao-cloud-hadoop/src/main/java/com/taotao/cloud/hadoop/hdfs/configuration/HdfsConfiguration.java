@@ -29,7 +29,7 @@ import org.springframework.context.annotation.Configuration;
  * @since 2020/10/29 15:11
  */
 @Data
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class HdfsConfiguration implements Serializable {
 
     private static final long serialVersionUID = -3927708731917979149L;

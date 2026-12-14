@@ -1048,34 +1048,6 @@ tlog:
   idGenerator: com.taotao.boot.logger.tlog.TlogIdGenerator
   mdcEnable: true
 
-knife4j:
-  gateway:
-    basic:
-      enable: true
-      username: admin
-      password: 123456
-    strategy: manual
-    discover: # 服务发现
-      enabled: true       # 开启服务发现 默认:true
-      version: openapi3
-      excluded-services: order-server,user-server       # 排除的服务名 默认:为空(建议排除网关服务)
-      swagger2:
-        url: '/v2/api-docs?group=default'       # 文档访问地址 默认：/v2/api-docs?group=default
-      oas3:
-        url: '/v3/api-docs'       # 文档访问地址 默认:/v3/api-docs
-        oauth2-redirect-url: ''       # oauth2 redirect url
-        validator-url: ''       # validator url
-      service-config:
-        aa:
-          order: 0
-          context-path: "asdf"
-          group-name: aaaa
-    routes:
-      - name: mall-server       # 分组名称
-        url: '/v3/api-docs'         # 文档地址
-        context-path: '/'         # context-path
-        service-name: mall-server         # 服务名
-        order: 1         # 排序
 
 # 配置断路器
 resilience4j:
@@ -1176,34 +1148,6 @@ resilience4j:
       backendA:
         #操作的超时时间，单位毫秒。这里设置为 1000，表示 backendA 服务的调用必须在 1 秒内完成，否则会被视为超时。
         timeoutDuration: 1000
-
-#knife4j:
-#  enable: true
-#  # 指定服务发现的模式聚合微服务文档
-#  strategy: discover
-#  discover：
-#  enable: true
-#  # 指定版本号(Swagger2|OpenAPI3)
-#  version : openapi3
-#  # 需要排除的微服务(eg:网关服务)
-#  excluded-services:
-#    - gateway-service
-#  # 各个聚合服务的个性化配置，key:注册中心中的服务名称，value：个性化配置
-#  service-config:
-#    user-service:
-#      # 排序
-#      order: 1
-#      # 前端显示名称
-#      group-name : 用户服务
-#      # 重新指定basePath，一般在OpenAPI3规范中需要
-#      context-path: /user
-#    order-service:
-#      # 排序
-#      order: 2
-#      # 前端显示名称
-#      group-name : 订单服务
-#      # 重新指定basePath，一般在OpenAPI3规范中需要
-#      context-path: /order
 
 springdoc:
   api-docs:

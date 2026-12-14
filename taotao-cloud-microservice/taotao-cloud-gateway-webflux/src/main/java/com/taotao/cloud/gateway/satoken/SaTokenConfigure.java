@@ -29,7 +29,7 @@ package com.taotao.cloud.gateway.satoken;
 // import org.springframework.web.server.ServerWebExchange;
 //
 // @ConditionalOnClass(SaReactorFilter.class)
-// @Configuration
+// @Configuration(proxyBeanMethods = false)
 // public class SaTokenConfigure {
 //
 //	// 注册 Sa-Token全局过滤器

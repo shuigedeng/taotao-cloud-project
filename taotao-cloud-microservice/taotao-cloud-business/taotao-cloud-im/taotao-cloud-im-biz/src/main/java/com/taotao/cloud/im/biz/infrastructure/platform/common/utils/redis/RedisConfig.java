@@ -25,7 +25,7 @@ import org.springframework.data.redis.serializer.RedisSerializer;
 import org.springframework.data.redis.serializer.StringRedisSerializer;
 
 /** redis配置 */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @EnableCaching
 public class RedisConfig {
 

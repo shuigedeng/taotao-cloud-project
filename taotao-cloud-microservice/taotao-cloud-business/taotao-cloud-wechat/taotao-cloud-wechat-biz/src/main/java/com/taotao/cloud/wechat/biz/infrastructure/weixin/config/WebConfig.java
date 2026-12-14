@@ -24,7 +24,7 @@ import org.springframework.web.servlet.config.annotation.InterceptorRegistry;
 import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 
 /** web配置 */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @AllArgsConstructor
 public class WebConfig implements WebMvcConfigurer {
     private final RedisTemplate redisTemplate;

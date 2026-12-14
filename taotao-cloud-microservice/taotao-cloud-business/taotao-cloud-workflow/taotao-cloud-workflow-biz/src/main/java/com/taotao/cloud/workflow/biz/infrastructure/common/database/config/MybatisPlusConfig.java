@@ -67,7 +67,7 @@ import java.util.*;
  * @since 2021/3/16 8:53
  */
 @Slf4j
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @ComponentScan("workflow")
 @MapperScan(basePackages = {"workflow.*.mapper", "workflow.mapper"})
 public class MybatisPlusConfig {

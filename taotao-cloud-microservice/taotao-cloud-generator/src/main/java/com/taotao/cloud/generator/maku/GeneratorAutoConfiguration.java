@@ -29,7 +29,7 @@ import org.springframework.context.annotation.Configuration;
  * @author 阿沐 babamu@126.com
  * <a href="https://maku.net">MAKU</a>
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @AllArgsConstructor
 @ComponentScan(basePackages = {"com.taotao.cloud.generator.maku"})
 @EnableConfigurationProperties(GeneratorProperties.class)

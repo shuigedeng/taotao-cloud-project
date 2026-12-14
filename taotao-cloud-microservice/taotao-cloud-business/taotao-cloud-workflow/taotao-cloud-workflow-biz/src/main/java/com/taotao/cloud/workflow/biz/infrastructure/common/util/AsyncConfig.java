@@ -32,7 +32,7 @@ import java.util.concurrent.Executor;
 import java.util.concurrent.ThreadPoolExecutor;
 
 /** 提供一个全局的Spring线程池对象 */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @EnableAsync(proxyTargetClass = true)
 @AllArgsConstructor
 public class AsyncConfig implements AsyncConfigurer {

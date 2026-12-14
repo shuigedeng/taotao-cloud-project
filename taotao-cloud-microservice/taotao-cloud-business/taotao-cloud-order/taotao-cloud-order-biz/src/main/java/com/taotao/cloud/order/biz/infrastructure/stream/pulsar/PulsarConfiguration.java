@@ -31,7 +31,7 @@ import org.springframework.context.event.EventListener;
  * @version 2026.04
  * @since 2025-12-19 09:30:45
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class PulsarConfiguration {
 
     @Bean
@@ -41,7 +41,7 @@ public class PulsarConfiguration {
                 .addProducer("other-topic", String.class);
     }
 
-    @Configuration
+    @Configuration(proxyBeanMethods = false)
     public static class PulsarErrorHandler {
 
         @Autowired

@@ -32,7 +32,7 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /** ShiroConfiguration */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class ShiroConfiguration {
 
     /**

@@ -25,7 +25,7 @@ import org.springframework.context.annotation.Configuration;
  * @description: 拦截全局异常类
  * @since 2022/8/19 15:39
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class GlobalException {
 
     // 全局异常拦截（拦截项目中的所有异常）

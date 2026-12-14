@@ -35,7 +35,7 @@ import org.springframework.web.util.pattern.PathPatternParser;
  * @since 2020/4/29 22:11
  * @version 2022.03
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class CorsConfiguration {
 
     @Bean

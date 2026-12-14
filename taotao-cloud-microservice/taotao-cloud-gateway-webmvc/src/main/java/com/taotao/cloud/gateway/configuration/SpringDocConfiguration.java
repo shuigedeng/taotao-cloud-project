@@ -16,7 +16,6 @@
 
 package com.taotao.cloud.gateway.configuration;
 
-// import com.github.xiaoymin.knife4j.spring.annotations.EnableKnife4j;
 import com.taotao.boot.common.support.version.TtcVersion;
 import io.swagger.v3.oas.models.Components;
 import io.swagger.v3.oas.models.ExternalDocumentation;
@@ -52,8 +51,7 @@ import org.springframework.context.annotation.Profile;
  * @since 2021/03/04 13:48
  */
 //@Profile(value = {"dev"})
-// @EnableKnife4j
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class SpringDocConfiguration {
 
     @Bean

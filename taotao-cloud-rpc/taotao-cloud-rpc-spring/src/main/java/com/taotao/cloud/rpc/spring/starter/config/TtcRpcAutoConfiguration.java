@@ -14,7 +14,7 @@ import org.springframework.context.annotation.Import;
 /**
  * ttc-RPC 自动装配入口
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @ConditionalOnProperty(prefix = "ttc.rpc", name = "enabled", matchIfMissing = true)
 @EnableConfigurationProperties(TtcRpcProperties.class)
 @Import({TtcRpcServerAutoConfiguration.class, TtcRpcConsumerAutoConfiguration.class, TtcRpcRegistryAutoConfiguration.class, TtcRpcServiceExporter.class, TtcRpcReferenceInjector.class})

@@ -53,7 +53,7 @@ import org.springframework.web.reactive.result.view.ViewResolver;
  *
  * @author shuigedeng
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class SentinelConfiguration {
 
     // @Bean

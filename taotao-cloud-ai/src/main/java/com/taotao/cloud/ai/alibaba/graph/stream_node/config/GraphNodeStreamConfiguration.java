@@ -36,7 +36,7 @@ import org.springframework.context.annotation.Configuration;
  * @author yingzi
  * @since 2025/6/13
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class GraphNodeStreamConfiguration {
 
     private static final Logger logger =

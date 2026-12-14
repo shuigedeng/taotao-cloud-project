@@ -18,7 +18,7 @@
 /// **
 // *  2019-2-11 liutf WebMvcConfig 整合 cors 和 SpringMvc MessageConverter
 // */
-// @Configuration
+// @Configuration(proxyBeanMethods = false)
 // public class WebMvcConfig implements WebMvcConfigurer {
 //
 //    @Override

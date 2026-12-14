@@ -34,7 +34,7 @@ import org.springframework.context.annotation.Configuration;
  * @version 2022.03
  * @since 2021/11/23 14:28
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class CircuitBreakerConfiguration {
 
     @Bean

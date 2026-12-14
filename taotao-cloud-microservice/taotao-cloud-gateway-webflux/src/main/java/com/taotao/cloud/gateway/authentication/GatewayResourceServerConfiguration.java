@@ -43,7 +43,7 @@ import org.springframework.security.web.server.SecurityWebFilterChain;
  * @version 2022.03
  * @since 2021/06/18 14:41
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @EnableWebFluxSecurity
 @ConditionalOnProperty(
         prefix = SecurityProperties.PREFIX,

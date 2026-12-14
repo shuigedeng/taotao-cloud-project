@@ -31,7 +31,7 @@ package com.taotao.cloud.sys.biz.infrastructure.supports.pulsar;
 // import org.springframework.context.annotation.Configuration;
 // import org.springframework.stereotype.Service;
 //
-// @Configuration
+// @Configuration(proxyBeanMethods = false)
 // public class TestProducerConfiguration {
 //
 //	@Bean

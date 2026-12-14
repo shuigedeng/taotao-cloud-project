@@ -16,7 +16,7 @@ import org.springframework.context.annotation.Configuration;
  * 初始化状态机
  */
 @Slf4j
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @RequiredArgsConstructor
 public class StateMachineRegister {
 	public static final String STATE_MACHINE_ID = "orderStateMachineId";

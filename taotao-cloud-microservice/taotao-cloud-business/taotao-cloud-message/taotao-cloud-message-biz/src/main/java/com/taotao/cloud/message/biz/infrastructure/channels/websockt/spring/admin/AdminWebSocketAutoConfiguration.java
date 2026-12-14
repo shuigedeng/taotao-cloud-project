@@ -15,7 +15,7 @@ import org.springframework.web.socket.server.HandshakeInterceptor;
  * @version 1.0
  */
 @Import({ SystemWebsocketEventListenerConfiguration.class, NotifyWebsocketEventListenerConfiguration.class })
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @RequiredArgsConstructor
 public class AdminWebSocketAutoConfiguration {
 

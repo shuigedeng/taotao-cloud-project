@@ -23,7 +23,7 @@ configurations {
             force "com.alipay.sofa:hessian:3.5.6"
         }
 
-        //exclude group: "commons-logging", module: "commons-logging"
+
     }
 }
 

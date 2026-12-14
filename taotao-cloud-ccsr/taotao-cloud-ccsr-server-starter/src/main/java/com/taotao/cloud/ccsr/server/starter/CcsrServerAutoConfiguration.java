@@ -34,7 +34,7 @@ import org.springframework.core.io.ResourceLoader;
  * @version 2026.04
  * @since 2025-12-19 09:30:45
  */
-@Configuration // 这里加不加这个注解都不影响，只是表示他是一个配置类
+@Configuration(proxyBeanMethods = false) // 这里加不加这个注解都不影响，只是表示他是一个配置类
 @Conditional(EnableCcsrCondition.class) // 核心控制
 public class CcsrServerAutoConfiguration {
 

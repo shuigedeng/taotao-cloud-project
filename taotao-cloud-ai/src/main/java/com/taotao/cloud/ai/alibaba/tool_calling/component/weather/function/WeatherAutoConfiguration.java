@@ -28,7 +28,7 @@ import org.springframework.context.annotation.Description;
  * @author yingzi
  * @date 2025/3/25:15:23
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @ConditionalOnClass(WeatherService.class)
 @EnableConfigurationProperties(WeatherProperties.class)
 @ConditionalOnProperty(

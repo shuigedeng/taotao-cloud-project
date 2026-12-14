@@ -44,7 +44,7 @@ import org.springframework.context.annotation.Configuration;
  * @author Binary Wang(https://github.com/binarywang)
  */
 @AllArgsConstructor
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @EnableConfigurationProperties(com.taotao.cloud.wechat.biz.weixin.config.WxMpProperties.class)
 public class WxMpConfiguration {
     private final LogHandler logHandler;

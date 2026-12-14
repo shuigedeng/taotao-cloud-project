@@ -28,7 +28,7 @@ import java.util.Properties;
  *
  * @author Mark sunlightcs@gmail.com
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class KaptchaConfig {
 
     @Bean

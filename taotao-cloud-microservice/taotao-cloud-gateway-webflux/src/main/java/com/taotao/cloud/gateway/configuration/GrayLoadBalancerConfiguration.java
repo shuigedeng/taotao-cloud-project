@@ -45,7 +45,7 @@ import org.springframework.web.reactive.function.client.ClientRequest;
  * @version 2022.03
  * @since 2020/5/2 19:33
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @EnableConfigurationProperties(GatewayLoadBalancerProperties.class)
 @ConditionalOnProperty(
         prefix = FilterProperties.PREFIX,

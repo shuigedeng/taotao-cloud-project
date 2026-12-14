@@ -22,7 +22,7 @@ import org.springframework.context.annotation.Configuration;
 
 /** API地址配置 */
 @Data
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @ConfigurationProperties(prefix = "taotao.api")
 public class ApiProperties {
 

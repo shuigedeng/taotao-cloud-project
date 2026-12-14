@@ -11,7 +11,7 @@ import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
  * @Author 刘森飚
  **/
 
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @Slf4j
 public class InterceptorConfig implements WebMvcConfigurer {
 

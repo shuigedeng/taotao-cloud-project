@@ -13,7 +13,7 @@ import org.springframework.context.annotation.Configuration;
  * @Author 刘森飚
  **/
 
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @Data
 public class RabbitMQConfig {
 

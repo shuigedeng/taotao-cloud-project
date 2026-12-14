@@ -37,8 +37,6 @@ dependencies {
     implementation "io.github.shuigedeng:taotao-boot-starter-cache-caffeine"
     implementation "io.github.shuigedeng:taotao-boot-starter-cache-redis"
 
-    implementation "com.github.xiaoymin:knife4j-gateway-spring-boot-starter:4.5.0"
-
     implementation "org.apache.commons:commons-pool2"
     implementation "org.apache.commons:commons-lang3"
     implementation "commons-fileupload:commons-fileupload:1.6.0"
@@ -89,7 +87,7 @@ configurations {
         //exclude group: "com.alibaba.csp", module: "sentinel-spring-webmvc-adapter"
         //exclude group: "com.alibaba.csp", module: "sentinel-spring-webmvc-v6x-adapter"
         exclude group: "com.querydsl", module: "querydsl-apt"
-        //exclude group: "commons-logging", module: "commons-logging"
+
     }
 }
 

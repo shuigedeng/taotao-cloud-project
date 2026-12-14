@@ -27,7 +27,7 @@ import org.springframework.web.socket.config.annotation.WebSocketHandlerRegistry
  * @author kong
  * @since: 2022-2-11
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @EnableWebSocket
 public class WebSocketConfig implements WebSocketConfigurer {
 

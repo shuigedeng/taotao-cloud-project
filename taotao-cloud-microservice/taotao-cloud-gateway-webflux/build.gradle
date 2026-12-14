@@ -42,12 +42,13 @@ dependencies {
 
     implementation "org.springframework.boot:spring-boot-starter-webflux"
 
-    implementation 'org.springdoc:springdoc-openapi-starter-webflux-api:3.2.0'
-    implementation 'org.springdoc:springdoc-openapi-starter-webflux-ui:3.2.0'
+    implementation 'org.springdoc:springdoc-openapi-starter-webflux-api'
+    implementation 'org.springdoc:springdoc-openapi-starter-webflux-ui'
+    implementation 'org.springdoc:springdoc-openapi-starter-webflux-scalar'
+    implementation 'org.springdoc:springdoc-openapi-starter-webflux-mcp'
 
-    implementation "com.github.xiaoymin:knife4j-openapi3-webflux-jakarta-spring-boot-starter"
-    implementation "com.github.xiaoymin:knife4j-openapi3-webflux-spring-boot-starter"
-    implementation "com.github.xiaoymin:knife4j-gateway-spring-boot-starter:4.5.0"
+    implementation "com.github.xiaoymin:knife4j-openapi3-webflux-boot4-spring-boot-starter:5.0.0"
+    implementation "com.github.xiaoymin:knife4j-gateway-spring-boot-starter:5.0.0"
 
     implementation "org.apache.commons:commons-pool2"
     implementation "org.apache.commons:commons-lang3"
@@ -98,7 +99,7 @@ configurations {
         exclude group: "org.springframework.boot", module: "spring-boot-starter-tomcat"
         exclude group: "com.alibaba.csp", module: "sentinel-spring-webmvc-adapter"
         exclude group: "com.querydsl", module: "querydsl-apt"
-        //exclude group: "commons-logging", module: "commons-logging"
+
     }
 }
 

@@ -1085,41 +1085,7 @@ springdoc:
   #    paths-to-match: '/**'
   #    packages-to-scan: com.xiaominfo.knife4j.demo.web
 
-knife4j:
-  production: false
-  enable: true
-  basic:
-    enable: false
-    username: admin
-    password: 123456
-  cors: false
-  documents:
-    - group: 1.2.x
-      name: 测试自定义标题分组
-      locations: classpath:md/*
-    - name: 标题2
-      locations: classpath:markdown1/*
-      group: 用户模块
-  setting:
-    swagger-model-name: 实体类列表
-    enableSwaggerModels: true
-    enableDocumentManage: true
-    enableHost: false
-    enableHostText: http://127.0.0.1:18568
-    enableRequestCache: true
-    enableFilterMultipartApis: false
-    enableFilterMultipartApiMethodType: POST
-    language: zh-CN
-    enableAfterScript: false
-    enableHomeCustom: true
-    homeCustomLocation: classpath:test/home.md
-    enableFooter: false
-    enableFooterCustom: true
-    footerCustomContent: 八一菜刀研究中心
-    enableSearch: true
-    enableDebug: true
-    enableOpenApi: true
-    enableGroup: true
+
 
 # 设置分块信息
 ##单位为M
@@ -1128,22 +1094,6 @@ upload:
   threadMaxSize: 25
   queueMaxSize: 100
   queueDir: C:\\Users\\NineSun\\Desktop\\11\\
-
-grpc:
-  enabled: true
-  enable-reflection: true
-  shutdownGrace: 30
-  port: 6565
-  security:
-    auth:
-      enabled: false
-  #netty-server:
-  #  keep-alive-time: 30s
-  #  max-inbound-message-size: 10MB
-  #  primary-listen-address: 10.10.15.23:0
-  #  additional-listen-addresses:
-  #    - 127.0.0.1:6767
-  #  on-collision-prefer-shaded-netty: false
 
 
 herodotus:

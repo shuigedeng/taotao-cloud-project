@@ -25,7 +25,7 @@ import org.springframework.stereotype.Component;
 
 /** 读取项目相关配置 */
 @Component
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @ConfigurationProperties(prefix = "platform")
 public class PlatformConfig {
 

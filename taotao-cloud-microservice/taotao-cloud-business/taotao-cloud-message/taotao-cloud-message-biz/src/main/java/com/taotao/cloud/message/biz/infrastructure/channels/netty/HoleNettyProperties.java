@@ -13,7 +13,7 @@ import org.springframework.context.annotation.Configuration;
  */
 @ConfigurationProperties(prefix = "netty")
 @Data
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class HoleNettyProperties {
 
     /**

@@ -29,7 +29,7 @@ import org.springframework.context.annotation.Configuration;
  * @author xxm
  * @since 2022/7/23
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @RequiredArgsConstructor
 public class WeComConfiguration {
     private final WeComProperties weComProperties;

@@ -22,7 +22,7 @@ import java.util.EnumSet;
  * @version 2026.04
  * @since 2025-12-19 09:30:45
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @EnableStateMachine(name = "OrderStateMachine")
 @Slf4j
 public class OrderStateMachineConfig extends

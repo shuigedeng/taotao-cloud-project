@@ -6,7 +6,7 @@ import org.springframework.context.annotation.Configuration;
 /**
  * 注册中心自动装配
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class TtcRpcRegistryAutoConfiguration {
 
     public TtcRpcRegistryAutoConfiguration(TtcRpcProperties properties) {

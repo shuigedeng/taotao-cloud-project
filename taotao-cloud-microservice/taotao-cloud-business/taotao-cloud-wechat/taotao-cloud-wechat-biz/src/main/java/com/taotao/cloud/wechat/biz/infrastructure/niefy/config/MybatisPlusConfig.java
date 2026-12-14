@@ -27,7 +27,7 @@ import org.springframework.context.annotation.Configuration;
  *
  * @author Mark sunlightcs@gmail.com
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class MybatisPlusConfig {
 
     /** 分页插件,一缓和二缓遵循mybatis的规则 */

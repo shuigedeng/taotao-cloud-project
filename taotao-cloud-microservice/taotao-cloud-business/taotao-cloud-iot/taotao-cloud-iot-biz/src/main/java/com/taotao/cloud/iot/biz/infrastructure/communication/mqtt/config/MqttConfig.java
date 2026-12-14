@@ -28,7 +28,7 @@ import org.springframework.messaging.MessageHandler;
  */
 @Data
 @Slf4j
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @IntegrationComponentScan
 @ConfigurationProperties(prefix = "spring.mqtt")
 public class MqttConfig {

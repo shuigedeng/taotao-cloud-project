@@ -19,7 +19,7 @@ package com.taotao.cloud.wechat.biz.infrastructure.niefy.config;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;
 import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 
-// @Configuration
+// @Configuration(proxyBeanMethods = false)
 public class CorsConfig implements WebMvcConfigurer {
 
     @Override

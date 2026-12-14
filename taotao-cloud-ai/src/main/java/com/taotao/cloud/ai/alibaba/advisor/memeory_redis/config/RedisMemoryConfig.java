@@ -25,7 +25,7 @@ import org.springframework.context.annotation.Configuration;
  * @author yingzi
  * @date 2025/5/28 08:21
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class RedisMemoryConfig {
 
     @Value("${spring.ai.memory.redis.host}")

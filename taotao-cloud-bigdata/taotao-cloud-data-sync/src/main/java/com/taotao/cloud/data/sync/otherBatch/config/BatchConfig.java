@@ -50,7 +50,7 @@ import org.springframework.jdbc.datasource.DataSourceTransactionManager;
  *
  * @author livk
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @EnableBatchProcessing
 public class BatchConfig {
 

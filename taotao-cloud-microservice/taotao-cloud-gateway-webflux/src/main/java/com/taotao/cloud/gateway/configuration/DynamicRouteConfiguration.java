@@ -53,14 +53,14 @@ import reactor.core.publisher.Mono;
  * @version 2022.03
  * @since 2020/5/2 19:33
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @ConditionalOnProperty(
         prefix = DynamicRouteProperties.PREFIX,
         name = "enabled",
         havingValue = "true")
 public class DynamicRouteConfiguration {
 
-    @Configuration
+    @Configuration(proxyBeanMethods = false)
     @ConditionalOnProperty(
             prefix = DynamicRouteProperties.PREFIX,
             name = "type",

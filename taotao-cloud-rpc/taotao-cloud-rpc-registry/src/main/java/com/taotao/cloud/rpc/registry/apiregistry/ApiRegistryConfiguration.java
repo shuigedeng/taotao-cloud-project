@@ -38,7 +38,7 @@ import org.springframework.core.Ordered;
  * @author: chejiangyi *
  * @since 2022-12-7
  **/
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @ConditionalOnProperty(
         name = com.taotao.cloud.rpc.registry.apiregistry.ApiRegistryProperties.Enabled,
         havingValue = "true")

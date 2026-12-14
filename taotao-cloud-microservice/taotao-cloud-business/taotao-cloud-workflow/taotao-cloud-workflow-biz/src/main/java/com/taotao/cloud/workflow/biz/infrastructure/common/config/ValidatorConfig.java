@@ -27,7 +27,7 @@ import org.springframework.validation.beanvalidation.MethodValidationPostProcess
 /**
  * 表单配置快速失败
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class ValidatorConfig {
 	@Bean
 	public Validator validator() {

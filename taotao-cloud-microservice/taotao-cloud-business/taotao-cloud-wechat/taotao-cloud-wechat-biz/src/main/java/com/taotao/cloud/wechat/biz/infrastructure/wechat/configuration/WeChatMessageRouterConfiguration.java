@@ -33,7 +33,7 @@ import org.springframework.context.annotation.Configuration;
  * @since 2022/7/16
  */
 @Slf4j
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @RequiredArgsConstructor
 public class WeChatMessageRouterConfiguration {
 

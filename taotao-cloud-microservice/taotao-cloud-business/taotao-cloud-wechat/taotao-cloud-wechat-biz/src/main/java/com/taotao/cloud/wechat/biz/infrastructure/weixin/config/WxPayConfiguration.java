@@ -30,7 +30,7 @@ import org.springframework.context.annotation.Configuration;
  * @author www.joolun.com
  */
 @Slf4j
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class WxPayConfiguration {
 
     private static com.taotao.cloud.wechat.biz.weixin.config.WxMaProperties wxMaProperties;

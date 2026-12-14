@@ -43,7 +43,7 @@ import org.springframework.context.annotation.Configuration;
  * @author yingzi
  * @since 2025/6/12
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class ObservationConfiguration {
 
     private static final Logger logger = LoggerFactory.getLogger(ObservationConfiguration.class);

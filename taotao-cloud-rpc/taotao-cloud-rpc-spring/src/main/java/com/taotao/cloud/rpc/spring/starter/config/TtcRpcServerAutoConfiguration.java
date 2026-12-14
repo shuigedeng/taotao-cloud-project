@@ -15,7 +15,7 @@ import org.springframework.context.event.EventListener;
  *
  * 在 Spring 上下文启动完成后，启动 Netty RPC Server。
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class TtcRpcServerAutoConfiguration {
 
     private static final Logger log = LogManager.getLogger(TtcRpcServerAutoConfiguration.class);

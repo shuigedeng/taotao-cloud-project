@@ -31,7 +31,7 @@ package com.taotao.cloud.sys.biz.infrastructure.config.sensitive;
 // * @version 2022.03
 // * @since 2022-03-25 15:01:33
 // */
-// @Configuration
+// @Configuration(proxyBeanMethods = false)
 // public class SensitiveQuartzConfig {
 //
 //	@Bean

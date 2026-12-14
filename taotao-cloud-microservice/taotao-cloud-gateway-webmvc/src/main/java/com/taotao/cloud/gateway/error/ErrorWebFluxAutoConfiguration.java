@@ -56,12 +56,12 @@ import org.springframework.web.servlet.ModelAndView;
  * @version 2022.03
  * @since 2020/4/29 22:12
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @ConditionalOnWebApplication(type = ConditionalOnWebApplication.Type.SERVLET)
 @EnableConfigurationProperties({ServerProperties.class, WebProperties.class})
 public class ErrorWebFluxAutoConfiguration {
 
-	@Configuration
+	@Configuration(proxyBeanMethods = false)
 	public class ErrorPageConfig implements ErrorPageRegistrar {
 
 		@Override

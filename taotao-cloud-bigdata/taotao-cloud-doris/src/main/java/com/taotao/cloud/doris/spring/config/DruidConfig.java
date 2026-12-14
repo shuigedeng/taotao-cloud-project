@@ -44,7 +44,7 @@ import org.springframework.context.annotation.Primary;
  * @version 2026.04
  * @since 2025-12-19 09:30:45
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class DruidConfig {
 
     @Bean

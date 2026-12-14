@@ -36,7 +36,7 @@ import java.util.stream.Collectors;
 /**
  * @author Binary Wang(https://github.com/binarywang)
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @EnableConfigurationProperties(WxCpProperties.class)
 public class WxCpConfiguration {
 

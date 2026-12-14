@@ -44,7 +44,7 @@ import org.springframework.web.reactive.result.view.ViewResolver;
  * @version 2022.03
  * @since 2020/4/29 22:12
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @ConditionalOnWebApplication(type = ConditionalOnWebApplication.Type.REACTIVE)
 @ConditionalOnClass(WebFluxConfigurer.class)
 @AutoConfigureBefore(WebFluxAutoConfiguration.class)

@@ -21,7 +21,7 @@ package com.taotao.cloud.sys.biz.infrastructure.supports.pulsar.example.configur
 // import org.springframework.context.annotation.Bean;
 // import org.springframework.context.annotation.Configuration;
 //
-// @Configuration
+// @Configuration(proxyBeanMethods = false)
 // public class ProducerConfiguration {
 //
 //	@Bean

@@ -22,7 +22,7 @@ import java.util.concurrent.ConcurrentMap;
  *
  * @author 
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 @Slf4j
 public class NettyServerConfig {
 

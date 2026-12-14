@@ -38,7 +38,7 @@ import org.springframework.security.web.util.matcher.RequestMatcher;
  * @version 2022.03
  * @since 2021/12/01 10:00
  */
-@Configuration
+@Configuration(proxyBeanMethods = false)
 public class SecurityConfiguration {
 
     private final String adminContextPath;
