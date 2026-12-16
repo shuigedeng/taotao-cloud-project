@@ -26,7 +26,7 @@ dependencies {
     api 'ch.qos.logback:logback-classic:1.6.8'
     api "com.google.guava:guava:33.8.0-jre"
 
-    api 'io.netty:netty-all:4.2.21.Final'
+    api 'io.netty:netty-all:4.2.22.Final'
 
     api("org.springframework.boot:spring-boot-starter-webmvc") {
         exclude group: "org.springframework.boot", module: "spring-boot-starter-undertow"
