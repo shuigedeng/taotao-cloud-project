@@ -44,7 +44,7 @@ repositories {
 }
 
 dependencies {
-    implementation platform("org.springframework.ai:spring-ai-bom:2.1.0")
+    implementation platform("org.springframework.ai:spring-ai-bom:2.1.1")
     implementation platform("com.alibaba.cloud.ai:spring-ai-alibaba-bom:2.1.0.1")
 
     //cloud
