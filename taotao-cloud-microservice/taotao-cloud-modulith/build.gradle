@@ -1,7 +1,8 @@
 dependencies {
     //cloud
-    implementation "io.github.shuigedeng:taotao-cloud-starter-stream"
     implementation "io.github.shuigedeng:taotao-cloud-starter-alibaba"
+    implementation "io.github.shuigedeng:taotao-cloud-starter-sentinel"
+    //implementation "io.github.shuigedeng:taotao-cloud-starter-stream"
     
     //boot
     implementation "io.github.shuigedeng:taotao-boot-starter-sentinel"
