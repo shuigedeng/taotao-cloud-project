@@ -56,10 +56,10 @@ dependencies {
     implementation "com.googlecode.aviator:aviator:5.4.4"
 
     //https://search.maven.org/artifact/com.google.protobuf/protobuf-java
-    implementation "com.google.protobuf:protobuf-java:4.36.2"
+    implementation "com.google.protobuf:protobuf-java:4.37.1"
     //https://search.maven.org/artifact/com.google.protobuf/protobuf-java-util
-    implementation "com.google.protobuf:protobuf-java-util:4.36.2"
-    implementation "com.google.protobuf:protobuf-javalite:4.36.2"
+    implementation "com.google.protobuf:protobuf-java-util:4.37.1"
+    implementation "com.google.protobuf:protobuf-javalite:4.37.1"
     //https://search.maven.org/artifact/com.googlecode.protobuf-java-format/protobuf-java-format
     //implementation "com.googlecode.protobuf-java-format:protobuf-java-format:1.4"
 
@@ -144,7 +144,7 @@ configurations {
         //    }
         //}
         //或者简写为 force 的优先级会比较高，会覆盖 strictly 策略
-        //implementation 'com.alibaba.fastjson2:fastjson2:2.0.66!!'
+        //implementation 'com.alibaba.fastjson2:fastjson2:2.0.67!!'
 
         resolutionStrategy {
             force "org.codehaus.groovy:groovy:3.0.25"

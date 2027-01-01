@@ -59,7 +59,7 @@ dependencies {
     annotationProcessor "org.mapstruct:mapstruct-processor:${mapstructProcessorVersion}"
     //https://github.com/entur/mapstruct-spi-protobuf
     //https://search.maven.org/artifact/no.entur.mapstruct.spi/protobuf-spi-impl
-    annotationProcessor "no.entur.mapstruct.spi:protobuf-spi-impl:1.81.0"
+    annotationProcessor "no.entur.mapstruct.spi:protobuf-spi-impl:1.84.0"
 
     annotationProcessor "org.springframework.boot:spring-boot-configuration-processor:${springBootVersion}"
 
@@ -86,12 +86,12 @@ dependencies {
     implementation "io.github.shuigedeng:taotao-boot-starter-webagg"
 
     //langchain4j
-    implementation 'dev.langchain4j:langchain4j-open-ai:1.24.1'
-    implementation 'dev.langchain4j:langchain4j-ollama:1.24.1'
-    implementation 'dev.langchain4j:langchain4j-spring-boot-starter:1.24.1-beta34'
-    implementation 'dev.langchain4j:langchain4j-anthropic-spring-boot-starter:1.24.1-beta34'
-    implementation 'dev.langchain4j:langchain4j-ollama-spring-boot-starter:1.24.1-beta34'
-    implementation 'dev.langchain4j:langchain4j-open-ai-spring-boot-starter:1.24.1-beta34'
+    implementation 'dev.langchain4j:langchain4j-open-ai:1.26.0'
+    implementation 'dev.langchain4j:langchain4j-ollama:1.26.0'
+    implementation 'dev.langchain4j:langchain4j-spring-boot-starter:1.26.0-beta36'
+    implementation 'dev.langchain4j:langchain4j-anthropic-spring-boot-starter:1.26.0-beta36'
+    implementation 'dev.langchain4j:langchain4j-ollama-spring-boot-starter:1.26.0-beta36'
+    implementation 'dev.langchain4j:langchain4j-open-ai-spring-boot-starter:1.26.0-beta36'
 
     //spring ai
     // https://repo.spring.io/milestone
@@ -233,9 +233,9 @@ dependencies {
     implementation "com.googlecode.aviator:aviator:5.4.4"
 
     //https://search.maven.org/artifact/com.google.protobuf/protobuf-java
-    implementation "com.google.protobuf:protobuf-java:4.36.2"
+    implementation "com.google.protobuf:protobuf-java:4.37.1"
     //https://search.maven.org/artifact/com.google.protobuf/protobuf-java-util
-    implementation "com.google.protobuf:protobuf-java-util:4.36.2"
+    implementation "com.google.protobuf:protobuf-java-util:4.37.1"
     //https://search.maven.org/artifact/com.googlecode.protobuf-java-format/protobuf-java-format
     //implementation "com.googlecode.protobuf-java-format:protobuf-java-format:1.4"
 

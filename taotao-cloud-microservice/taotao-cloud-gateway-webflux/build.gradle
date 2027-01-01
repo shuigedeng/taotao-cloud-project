@@ -77,8 +77,8 @@ dependencies {
     ////https://search.maven.org/artifact/cn.dev33/sa-token-reactor-spring-boot-starter
     //implementation 'cn.dev33:sa-token-reactor-spring-boot4-starter:1.46.0'
 
-    implementation "com.google.protobuf:protobuf-java:4.36.2"
-    implementation "com.google.protobuf:protobuf-java-util:4.36.2"
+    implementation "com.google.protobuf:protobuf-java:4.37.1"
+    implementation "com.google.protobuf:protobuf-java-util:4.37.1"
 }
 
 configurations {
@@ -90,8 +90,8 @@ configurations {
             //todo 临时使用
             force "io.opentelemetry:opentelemetry-api-incubator:1.68.0-alpha"
 
-            force "com.google.protobuf:protobuf-java:4.36.2"
-            force "com.google.protobuf:protobuf-java-util:4.36.2"
+            force "com.google.protobuf:protobuf-java:4.37.1"
+            force "com.google.protobuf:protobuf-java-util:4.37.1"
         }
 
         exclude group: "org.springframework", module: "spring-webmvc"

@@ -63,7 +63,7 @@ dependencies {
     //implementation 'org.slf4j:slf4j-api:2.0.20'
     //implementation 'org.slf4j:slf4j-reload4j:2.0.20'
 
-    implementation "com.alibaba.fastjson2:fastjson2:2.0.66"
+    implementation "com.alibaba.fastjson2:fastjson2:2.0.67"
 
 }
 
